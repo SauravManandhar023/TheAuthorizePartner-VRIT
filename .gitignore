@@ -1,0 +1,32 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# IDE - Eclipse
+.settings/
+.classpath
+.project
+bin/
+*.iml
+.idea/
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Test reports
+test-output/
+allure-results/
+.allure/
+
+# Sensitive config (if any)
+*.secret
+*.local

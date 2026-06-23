@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Signup Automation Suite" verbose="1">
+    <test name="Signup Tests">
+        <classes>
+            <class name="tests.SignupTest" />
+        </classes>
+    </test>
+</suite>

@@ -34,7 +34,13 @@ Automated signup flow for [Authorized Partner](https://authorized-partner.vercel
    cd The_Authorized_Partner
    ```
 
-2. **Compile the project** — downloads all Maven dependencies (Selenium, TestNG, Allure, OkHttp, etc.)
+2. **Pull LFS-managed assets** (required to get the demo video locally)
+   ```bash
+   git lfs install
+   git lfs pull
+   ```
+
+3. **Compile the project** — downloads all Maven dependencies (Selenium, TestNG, Allure, OkHttp, etc.)
    ```bash
    mvn clean compile
    ```
